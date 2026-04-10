@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: "Cairo", sans-serif;
+    text-align:center;
+    background: linear-gradient(135deg,#74b9ff,#dfe6e9);
+    min-height:100vh;
+}
+
+/* العنوان */
+
+h1{
+    margin-top:40px;
+    font-size:40px;
+    color:#2d3436;
+    text-shadow:2px 2px 5px rgba(0,0,0,0.2);
+}
+
+/* منطقة اللعبة */
+
+#gameArea{
+    position:relative;
+    width:850px;
+    height:220px;
+    margin:40px auto;
+    background: linear-gradient(#87ceeb,#ffffff);
+    border-radius:15px;
+    border:3px solid #2d3436;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* الأرض */
+
+#ground{
+    position:absolute;
+    width:1600px;
+    height:20px;
+    bottom:0;
+    background:#2d3436;
+}
+
+/* الديناصور */
+
+#dino{
+    position:absolute;
+    width:55px;
+    height:55px;
+    bottom:20px;
+    left:60px;
+
+    background:url('../img/photo_2026-04-09_18-39-34.jpg') no-repeat center;
+    background-size:cover;
+
+    border-radius:50%;
+    box-shadow:0 5px 10px rgba(0,0,0,0.3);
+}
+
+/* العقبة */
+
+.obstacle{
+    position:absolute;
+    width:18px;
+    height:40px;
+    background:#ff4757;
+    bottom:20px;
+    border-radius:6px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.obstacle p{
+    font-size:8px;
+    color:white;
+    margin:0;
+}
+
+/* السكور */
+
+p{
+    font-size:22px;
+    margin-top:10px;
+}
+
+#score{
+    font-weight:bold;
+    color:#d63031;
+    font-size:28px;
+}
+
+/* الزرار */
+
+button{
+    margin-top:15px;
+    padding:12px 25px;
+    font-size:18px;
+    font-family:"Cairo",sans-serif;
+
+    background:linear-gradient(45deg,#ff7675,#d63031);
+    color:white;
+
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+
+    transition:0.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+button:hover{
+    transform:scale(1.05);
+    background:linear-gradient(45deg,#ff6b6b,#c0392b);
+}
+@media (max-width:900px){
+
+#gameArea{
+    width:95%;
+    height:200px;
+}
+
+h1{
+    font-size:28px;
+}
+
+button{
+    font-size:20px;
+    padding:15px 30px;
+}
+
+}
